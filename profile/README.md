@@ -1,3 +1,3 @@
-# CDU Südniedersachsen
+# CDU Kreisverband Hildesheim
 
-Hallo. Wenn du Mitglied werden möchtest, melde dich bei Levin: [post@levinkeller.de](mailto:post@levinkeller.de).
+Hallo. Wenn Sie CDU-Mitglied im Kreisverband Hildesheim sind und hier teilnehmen möchten, melden Sie sich bitte bei Levin Keller: [post@levinkeller.de](mailto:post@levinkeller.de).
